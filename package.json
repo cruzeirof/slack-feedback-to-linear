@@ -1,0 +1,17 @@
+{
+  "name": "slack-feedback-to-linear",
+  "version": "1.0.0",
+  "description": "Slack message shortcut that summarizes feedback and creates Linear issues",
+  "type": "module",
+  "scripts": {
+    "dev": "vercel dev",
+    "deploy": "vercel --prod",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@vercel/functions": "^1.0.0",
+    "openai": "^4.0.0",
+    "@linear/sdk": "^29.0.0",
+    "@slack/web-api": "^7.0.0"
+  }
+}
